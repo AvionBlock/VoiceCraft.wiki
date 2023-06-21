@@ -2,7 +2,7 @@ Welcome to the VoiceCraft Proximity Chat wiki!
 
 ## Getting Started
 - [Installing the Client](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Installing-the-Client)
-- Link2
+- [Installing the Server](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Installing-the-Server)
 
 ## Server Specific Topics
 - [Server Properties](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Server-Properties)
