@@ -20,7 +20,7 @@ The output device is the speakers that will be used to play audio from other cli
 ### Directional Hearing(Experimental)
 This setting enables directional audio that takes into account your player rotation and adjusts audio panning depending on where the audio source is coming from. This setting only works when you are connected via server sided login.
 
-### Pinpoint Player Accuracy
+### Pinpoint Player Accuracy(Experimental)
 This setting enables audio calculations that takes into account your latency and velocity and tries to adjust/correct the audio source location to match your client. THIS SETTING DOES NOT DO ANYTHING YET!!
 
 ### Websocket Port
