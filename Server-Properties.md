@@ -25,7 +25,7 @@ VoicePortUDP is the port the Voice Socket will start on that allows people to sp
 MCCommPortTCP is the port the Server to Server communication Socket will start on that the VoiceCraft and Minecraft server to communicate and sync with each other. This setting will only accept values between **1025 - 65535**. This port is required to be port forwarded via firewall and/or router if you want an external minecraft server on a different machine to connect and link successfully. (MAKE SURE ITS PORT FORWARDED VIA TCP TYPE OTHERWISE THE SERVER LINKING WILL FAIL!).
 
 ## PermanentServerKey
-PermanentServerKey is the key that is used for linking the minecraft server and VoiceCraft server together. Leaving this blank or null will prompt the MCComm Socket to generate a random temporary key automatically. Setting this value to something will prompt the MCComm Socket to use the key that was set.
+PermanentServerKey is the key that is used for linking the minecraft server and VoiceCraft server together. Leaving this blank or null will prompt the MCComm Socket to generate a random temporary key automatically. Setting this value to something will prompt the MCComm Socket to use the key that was set. This setting only accepts string or null values.
 
 ## ConnectionType
 ConnectionType is the setting that defines whether the server will only accept server sided logins, client sided logins or both. This setting will only accept values between **0 - 2**:
