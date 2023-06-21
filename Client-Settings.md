@@ -7,14 +7,18 @@ In the main home screen of the VoiceCraft application. You will see a ⚙ icon o
 
 Clicking on this icon will pop up with the settings screen.
 
-## The Settings (PC)
 On PC your settings page will look like this:
 ![Screenshot (14)](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/53bc3b7a-7854-4cea-8280-2e0ac3bbb25d)
 
-### Input Device
+On Mobile your settings page will look like this:
+![Screenshot_2023-06-21-13-44-22-91_eef80440bd0f7b49044aa2c60ff4eb12](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/9e996e23-c309-4707-b927-a58c5957abbf)
+
+
+## The Settings
+### Input Device (PC)
 The input device is the microphone that will be used when you have successfully connected and binded to a VoiceCraft server. Keeping this as default will choose the device that your windows OS will select.
 
-### Output Device
+### Output Device (PC)
 The output device is the speakers that will be used to play audio from other clients when they are speaking. Keeping this as default will choose the device that your windows OS will select.
 
 ### Directional Hearing(Experimental)
