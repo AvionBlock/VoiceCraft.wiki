@@ -5,7 +5,7 @@ Welcome to the VoiceCraft Proximity Chat wiki!
 - Link2
 
 ## Server Specific Topics
-- Links
+- [Server Properties](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Server-Properties)
 
 ## Client Specific Topics
--Links
+- [Client Settings](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Client-Settings)
