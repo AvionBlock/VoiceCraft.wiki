@@ -3,8 +3,7 @@
 ## Downloading the client
 Navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download the appropriate file for your device. File Descriptions below...
 
-- VoiceCraft.Windows_x64.zip: Packaged zip file for x64 windows version of VoiceCraft.
-- VoiceCraft.Windows.zip: Non packaged zip file for windows version of VoiceCraft. **REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**
+- VoiceCraft.Windows.zip: Non packaged zip file for windows version of VoiceCraft. [**REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
 - VoiceCraft.Mobile.apk: Packaged app to install the android version of VoiceCraft.
 
 Once downloaded, if you have downloaded the android version, navigate to the VoiceCraft.Mobile.apk file, then click on the file and click on install. If you have downloaded the windows version, navigate to the downloaded zip file then right click and extract all.
