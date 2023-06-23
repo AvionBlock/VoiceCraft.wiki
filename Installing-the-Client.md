@@ -1,7 +1,7 @@
 # Installing the Client
 
 ## Downloading the client
-Navigate to the [Releases]("https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases") page and select the latest available version. Then download the appropriate file for your device. File Descriptions below...
+Navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download the appropriate file for your device. File Descriptions below...
 
 - VoiceCraft.Windows_x64.zip: Packaged zip file for x64 windows version of VoiceCraft.
 - VoiceCraft.Windows.zip: Non packaged zip file for windows version of VoiceCraft. **REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**
