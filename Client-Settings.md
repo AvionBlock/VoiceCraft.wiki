@@ -8,7 +8,7 @@ In the main home screen of the VoiceCraft application. You will see a ⚙ icon o
 Clicking on this icon will pop up with the settings screen.
 
 On PC your settings page will look like this:
-![Screenshot (14)](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/53bc3b7a-7854-4cea-8280-2e0ac3bbb25d)
+![VoiceCraftSettingsPC](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/62e4b6d3-1be6-4357-9563-d90db2bbc4b6)
 
 On Mobile your settings page will look like this:
 ![Screenshot_2023-06-21-13-44-22-91_eef80440bd0f7b49044aa2c60ff4eb12](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/9e996e23-c309-4707-b927-a58c5957abbf)
