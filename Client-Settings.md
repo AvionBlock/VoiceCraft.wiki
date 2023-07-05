@@ -11,8 +11,7 @@ On PC your settings page will look like this:
 ![VoiceCraftSettingsPC](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/62e4b6d3-1be6-4357-9563-d90db2bbc4b6)
 
 On Mobile your settings page will look like this:
-![VoiceCraftSettingsMobile](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/43c74c8f-34ce-4a18-91dc-67afe00b49f5)
-
+![VoiceCraftSettingsMobile](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/f2f897f2-bb72-443d-a6cf-12628304b6e1)
 
 ## The Settings
 ### Input Device (PC)
