@@ -20,7 +20,6 @@ To add a server. Click on the top right + button of the application and fill in 
 - `Name:` The name of the server you want to display in your server list.
 - `Server IP:` The server IP that you want it to connect to. Hoster must provide this information.
 - `Port:` The server's open port. Hoster must provide this information.
-- `Client Sided Positioning:` The optional value to tick whether you want your minecraft game to communicate directly with the VoiceCraft application. It is recommended to keep this off unless the server you are connecting to requires you to turn this on!
 
 Once you are done. Click on **Add Server**.
 
