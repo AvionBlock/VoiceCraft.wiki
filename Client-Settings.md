@@ -11,7 +11,7 @@ On PC your settings page will look like this:
 ![VoiceCraftSettingsPC](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/62e4b6d3-1be6-4357-9563-d90db2bbc4b6)
 
 On Mobile your settings page will look like this:
-![Screenshot_2023-06-21-13-44-22-91_eef80440bd0f7b49044aa2c60ff4eb12](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/9e996e23-c309-4707-b927-a58c5957abbf)
+![VoiceCraftSettingsMobile](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/43c74c8f-34ce-4a18-91dc-67afe00b49f5)
 
 
 ## The Settings
@@ -27,5 +27,14 @@ This setting enables directional audio that takes into account your player rotat
 ### Pinpoint Player Accuracy(Experimental)
 This setting enables audio calculations that takes into account your latency and velocity and tries to adjust/correct the audio source location to match your client. THIS SETTING DOES NOT DO ANYTHING YET!!
 
+### SoftLimiter Enabled
+Enables or disables the SoftLimiter that increases volume of quiet audio and clips any loud/clipping audio. This takes into effect after audio has been mixed when multiple people are talking.
+
+### Client Sided Positioning
+Enables or disables client sided positioning which uses a communication between the Minecraft Game and the VoiceCraft application to then send to the VoiceCraft server about your position. This is very experimental and new and may not work until Mojang realises MCWSS is a thing to consider supporting more. Enabling this setting will limit you to only connect to servers that have this feature enabled.
+
 ### Websocket Port
 This setting sets the port that it will use when logging into a VoiceCraft server via client side. This setting only accepts values between **1025 - 65535**. Make sure you remember the port you set for this setting as it is used to link your minecraft game and the VoiceCraft application to communicate with each other.
+
+### SoftLimiter Gain
+This setting sets the gain to increase quiet volume by in decibels.
