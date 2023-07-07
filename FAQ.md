@@ -17,7 +17,7 @@ To find the IP address and port for your server. You can type `ipconfig` in term
 No. I will only be providing resources to vanilla BDS. You can make the pocketmine port yourself if you wanted to. Which in that case you can look at the addon and take the protocols from there and port to a pocketmine plugin.
 
 ## Will VoiceCraft work if I am using Apex hosting or some other minecraft hosting provider?
-Depends. If your hosting provider allows communication from minecraft server to VoiceCraft server then yes. It will work. However you need to host VoiceCraft server on a server with the MCComm port open and forwarded in order for communication to happen.
+Depends. If your hosting provider allows communication from minecraft server to VoiceCraft server then yes. It will work. However you need to host the VoiceCraft server on a server with the MCComm port open and forwarded in order for communication to happen.
 
 ## Does VoiceCraft work on console?
 Not directly. But yes it will work **with** console but not **on** console. It has been confirmed and tested to work with console via server sided positioning but client sided has not been tested yet.
