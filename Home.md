@@ -9,3 +9,6 @@ Welcome to the VoiceCraft Proximity Chat wiki!
 
 ## Client Specific Topics
 - [Client Settings](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Client-Settings)
+
+## Other
+- [FAQ](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/FAQ)
