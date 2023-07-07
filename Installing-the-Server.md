@@ -38,7 +38,7 @@ your file should look like this in case you have just created the file for the f
 4. Paste the addon folder inside of the `behavior_packs` folder. The directory to the addon folder must look like this. `yourworld/behavior_packs/VoiceCraft.Addon/`. It must not look like `yourworld/behavior_packs/VoiceCraft.Addon/VoiceCraft.Addon` etc...
 
 ### Enabling @minecraft/server-net module
-To enable the `@minecraft/server-net` module. Navigate to `YourServer/config/default/permissions.json` and replace the following with
+To enable the `@minecraft/server-net` module. Navigate to `YourServer/config/default/permissions.json` and replace the contents of the file with
 ```json
 {
   "allowed_modules": [
