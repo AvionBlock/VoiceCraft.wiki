@@ -24,3 +24,6 @@ Not directly. But yes it will work **with** console but not **on** console. It h
 
 ## Will VoiceCraft work with realms?
 Yes. Only with client sided positioning enabled.
+
+## Does VoiceCraft work with Java players on geyser servers.
+At this very moment. It is possible to port the addon to a Java plugin and have it work for both java and bedrock players. So the answer to this question is **YES** but only for server sided positioning support.
