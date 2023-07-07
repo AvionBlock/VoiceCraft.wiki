@@ -1,3 +1,50 @@
 # Installing the Server
 
-TODO
+## Windows Installation
+### Downloading the server
+First navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download both files below.
+
+- VoiceCraft.Server.zip - Non packaged Windows, MACOS and Linux compatible server. [**REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
+- VoiceCraft.Addon.zip - Addon for BDS.
+
+if you do not have a bedrock dedicated server already running. You can download the appropriate file here https://www.minecraft.net/en-us/download/server/bedrock.
+
+Once downloaded. Extract all the downloaded files.
+
+### Installing the addon
+To install the addon you will need to put it onto a pre-existing world. There are 2 ways to go about this. First is to install the addon onto minecraft then add it onto a world then export that world or the second is to do it manually.
+
+If you are doing it manually. Here are the steps below:
+
+1. Navigate into the folder of your world and create or open `world_behavior_packs.json` file.
+2. Inside `world_behavior_packs.json` file and add the following content:
+```json
+{
+  "pack_id" : "87b49038-e613-4216-b265-6101b83376e2",
+  "version" : [ 1, 4, 0 ]
+ }
+```
+
+your file should look like this in case you have just created the file for the first time:
+```json
+[
+ {
+  "pack_id" : "87b49038-e613-4216-b265-6101b83376e2",
+  "version" : [ 1, 4, 0 ]
+ }
+]
+```
+3. Create a folder inside your world folder called `behavior_packs`.
+4. Paste the addon folder inside of the `behavior_packs` folder. The directory to the addon folder must look like this. `yourworld/behavior_packs/VoiceCraft.Addon/`. It must not look like `yourworld/behavior_packs/VoiceCraft.Addon/VoiceCraft.Addon` etc...
+
+### Starting the server
+Navigate inside your extracted `VoiceCraft.Server` folder and double click on `VoiceCraft.Server.exe`. This will start the server however, if for some reason a console window pops up and disappears instantly. This means you have not installed the .NET 7.0 Drivers. Please navigate to the top of this page to find the link to install the .NET 7.0 drivers. The server will also give you the link, but to see it. You will need to start the server via terminal.
+
+If the server does not start, this means one of the `ServerProperties.json` is invalid or the MCComm failed to start due to not being able to bind to its port. If this happens the server will give you instructions on how to fix it.
+
+Once started. You will also need to port forward the appropriate ports listed in ServerProperties.json. You do not need to port forward MCComm port unless you explicitly need to connect an external minecraft server to the VoiceCraft server. Instructions Below...
+
+### Linking the servers
+Once both servers are up and running. Join the minecraft server through minecraft and type the following command in chat. `!connect <yourserverIP> <MCCommPort> <ServerKey>` (Your server key is given to you in the VoiceCraft console when you start it). 
+
+If you are trying to link the minecraft server to a VoiceCraft server that is hosted on an external machine. You must input the IP address to that machine that can be found by typing `ipconfig` in terminal. If both the VoiceCraft server and the minecraft server are hosted on the same machine. You can type in the following address `127.0.0.1` or `localhost`.
