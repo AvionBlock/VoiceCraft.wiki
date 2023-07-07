@@ -34,5 +34,6 @@ Once you are connected to the server the status bar will display something simil
 
 - Input the incorrect port if you have changed the WebsocketPort in the voicecraft settings.
 - Are trying to connect an external minecraft game to the VoiceCraft application.
+- Have not enabled UWP loopback(Windows Only). To enable it, You must open powershell in administrator mode and put in the following command `CheckNetIsolation LoopbackExempt -a -n="Microsoft.MinecraftUWP_8wekyb3d8bbwe"`
 
 NOTE: IT IS NOT RECOMMENDED TO USE CLIENT SIDED POSITIONING AS CROSS WORLD TALKING IS AN ISSUE THAT CANNOT BE PREVENTED DUE TO MCWSS LIMITATIONS. ONLY USE THIS FEATURE IF THE SERVER ENFORCES IT OR YOU ARE ABLE TO HOST A PRIVATE VOICECRAFT SERVER. THIS METHOD CAN ALSO BE EXPLOITED SO BE AWARE THAT PEOPLE COULD LISTEN TO YOUR CONVERSATIONS ON HYBRID OR CLIENT SIDED MODE SERVERS!
