@@ -21,3 +21,6 @@ Depends. If your hosting provider allows communication from minecraft server to 
 
 ## Does VoiceCraft work on console?
 Not directly. But yes it will work **with** console but not **on** console. It has been confirmed and tested to work with console via server sided positioning but client sided has not been tested yet.
+
+## Will VoiceCraft work with realms?
+Yes. Only with client sided positioning enabled.
