@@ -37,6 +37,21 @@ your file should look like this in case you have just created the file for the f
 3. Create a folder inside your world folder called `behavior_packs`.
 4. Paste the addon folder inside of the `behavior_packs` folder. The directory to the addon folder must look like this. `yourworld/behavior_packs/VoiceCraft.Addon/`. It must not look like `yourworld/behavior_packs/VoiceCraft.Addon/VoiceCraft.Addon` etc...
 
+### Enabling @minecraft/server-net module
+To enable the `@minecraft/server-net` module. Navigate to `YourServer/config/default/permissions.json` and replace the following with
+```json
+{
+  "allowed_modules": [
+    "@minecraft/server-gametest",
+    "@minecraft/server",
+    "@minecraft/server-ui",
+    "@minecraft/server-admin",
+    "@minecraft/server-editor",
+    "@minecraft/server-net"
+  ]
+}
+```
+
 ### Starting the server
 Navigate inside your extracted `VoiceCraft.Server` folder and double click on `VoiceCraft.Server.exe`. This will start the server however, if for some reason a console window pops up and disappears instantly. This means you have not installed the .NET 7.0 Drivers. Please navigate to the top of this page to find the link to install the .NET 7.0 drivers. The server will also give you the link, but to see it. You will need to start the server via terminal.
 
