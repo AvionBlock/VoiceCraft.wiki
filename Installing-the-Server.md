@@ -5,7 +5,8 @@
 First navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download both files below.
 
 - VoiceCraft.Server.zip - Non packaged Windows, MACOS and Linux compatible server. [**REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
-- VoiceCraft.Addon.zip - Addon for BDS.
+- VoiceCraft.Addon.BP.zip - Behaviour pack addon for BDS.
+- VoiceCraft.Addon.RP.zip - Resource pack addon for BDS.
 
 if you do not have a bedrock dedicated server already running. You can download the appropriate file here https://www.minecraft.net/en-us/download/server/bedrock.
 
@@ -36,6 +37,7 @@ your file should look like this in case you have just created the file for the f
 ```
 3. Create a folder inside your world folder called `behavior_packs`.
 4. Paste the addon folder inside of the `behavior_packs` folder. The directory to the addon folder must look like this. `yourworld/behavior_packs/VoiceCraft.Addon/`. It must not look like `yourworld/behavior_packs/VoiceCraft.Addon/VoiceCraft.Addon` etc...
+5. Do all the same steps above for the resource pack. Except change the `"pack_id"` to `"8fb7c496-069b-42f0-9a37-9de4d59d01ea"` for the `world_resource_packs.json` and name any new file/folder creations to `resource`.
 
 ### Enabling @minecraft/server-net module
 To enable the `@minecraft/server-net` module. Navigate to `YourServer/config/default/permissions.json` and replace the contents of the file with
