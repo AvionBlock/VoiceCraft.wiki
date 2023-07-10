@@ -8,10 +8,10 @@ In the main home screen of the VoiceCraft application. You will see a ⚙ icon o
 Clicking on this icon will pop up with the settings screen.
 
 On PC your settings page will look like this:
-![VoiceCraftSettingsPC](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/62e4b6d3-1be6-4357-9563-d90db2bbc4b6)
+![VoiceCraftSettingsPC](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e920a0a0-9f47-4177-b54e-634902748449)
 
 On Mobile your settings page will look like this:
-![VoiceCraftSettingsMobile](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/f2f897f2-bb72-443d-a6cf-12628304b6e1)
+![VoiceCraftSettingsMobile](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/11eef624-a8c5-439c-8a16-1b6ab729303d)
 
 ## The Settings
 ### Input Device (PC)
@@ -32,8 +32,14 @@ Enables or disables the SoftLimiter that increases volume of quiet audio and cli
 ### Client Sided Positioning
 Enables or disables client sided positioning which uses a communication between the Minecraft Game and the VoiceCraft application to then send to the VoiceCraft server about your position. This is very experimental and new and may not work until Mojang realises MCWSS is a thing to consider supporting more. Enabling this setting will limit you to only connect to servers that have this feature enabled.
 
+### Preferred Permanent Key Enabled
+Enables or disables the preferred permanent key setting below.
+
 ### Websocket Port
 This setting sets the port that it will use when logging into a VoiceCraft server via client side. This setting only accepts values between **1025 - 65535**. Make sure you remember the port you set for this setting as it is used to link your minecraft game and the VoiceCraft application to communicate with each other.
+
+### Preferred Permanent Key
+This setting sets the preferred permanent key for the server to use when you connect to a server. Keep in mind that the server may not accept your preferred key due to a key conflict inside the server. This setting only accepts values between **0 - 65535**.
 
 ### SoftLimiter Gain
 This setting sets the gain to increase quiet volume by in decibels.
