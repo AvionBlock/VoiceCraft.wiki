@@ -8,7 +8,7 @@ Your ServerProperties.json file will get generated in the same directory as the 
   "PermanentServerKey": "",
   "ConnectionType": 0,
   "ExternalServerTimeoutMS": 5000,
-  "ClientTimeoutMS": 5000,
+  "ClientTimeoutMS": 8000,
   "Channels": [],
   "ProximityDistance": 30,
   "ProximityToggle": true,
