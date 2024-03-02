@@ -3,37 +3,33 @@
 ## Downloading the client
 Navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download the appropriate file for your device. File Descriptions below...
 
-- VoiceCraft.Windows.zip: Non packaged zip file for windows version of VoiceCraft. [**REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
+- VoiceCraft.Windows.zip: Packaged zip file for windows version of VoiceCraft. [**REQUIRES YOU TO INSTALL .NET 8.0 DRIVERS.**] (Note, Drivers will install automatically via the `.msix` installer)
 - com.sine.voicecraft.mobile.apk: Packaged app to install the android version of VoiceCraft.
 
-Once downloaded, if you have downloaded the android version, navigate to the VoiceCraft.Mobile.apk file, then click on the file and click on install. If you have downloaded the windows version, navigate to the downloaded zip file then right click and extract all.
+## Windows
+Once downloaded. Extract the `zip` file.
 
-## Starting the client
-Once you have done the steps above. To start the application:
+IF YOU HAVE ALREADY INSTALLED THE CERTIFICATE. YOU DO NOT NEED TO DO THIS AGAIN UNLESS THE MSIX INSTALLER CANNOT VERIFY THE CERTIFICATE! If you have already installed the certificate, You can skip this entire part below...
 
-- Navigate to the app on your home screen and click on the app (Android).
-- Navigate into the extracted folder and double click on VoiceCraft.Windows.exe (PC).
+### Installing the certificate
+Open the certificate (`.cer`) file.
 
-## Adding a server
-To add a server. Click on the top right + button of the application and fill in the required parameters as explained below:
+![Screenshot 2024-03-02 172957](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/0c0e5a11-9c14-4809-a311-ebb9df0af70c)
 
-- `Name:` The name of the server you want to display in your server list.
-- `Server IP:` The server IP that you want it to connect to. Hoster must provide this information.
-- `Port:` The server's open port. Hoster must provide this information.
+Next, Click on `Install certificate...`.
 
-Once you are done. Click on **Add Server**.
+![Screenshot 2024-03-02 173116](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e1a32d79-e115-4e46-a270-04c25f5b2b21)
 
-## Connecting to the server
-To connect to the server. Click on **View**. This will display a new screen with information about the server if it successfully is able to ping it. If not, then the server is either outdated, not running or the port isn't open on the server. Click on **Connect** to connect to the server. If you are not able to connect the most likely issue is the Voice Port is not open which then you could pretty much blame the Hoster for that issue.
+Select `Local Machine` and click `Next`.
 
-## Binding (Server Sided Positioning)
-Once you are connected to the server the status bar will display something similar to **Connected - Key: 0 Waiting for binding...**. You must then open minecraft and connect to the minecraft server that the VoiceCraft server is linked to (Hoster must provide this information). Once you are logged in, use the key given to you in the application to type the following command in the minecraft chat. `!bind <YourKey>`. In the case for the example status message above it would be `!bind 0`. Once you have successfully binded you will now be able to chat with other players!
+![Screenshot 2024-03-02 173503](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/02d86f75-e384-46c7-8976-527a703d8676)
 
-## Binding (Client Sided Positioning)
-Once you are connected to the server the status bar will display something similar to **Voice Connected Waiting for MCWSS connection...**. You must then open minecraft and load a single player world (MUST BE A SINGLEPLAYER WORLD AS WE ARE USING A SPECIFIC SINGLEPLAYER ONLY COMMAND!). Once you are loaded into the world, Open up chat and type the following command. `/connect 127.0.0.1:8080`. This will connect the minecraft game to the VoiceCraft application. If connection is successful then you are able to communicate with other players even on realms, other singleplayer worlds or servers! If for some reason you are unable to successfully connect then you have either
+Select `Place all certificates in the following store` then click on `Browse`, Select `Trusted People` then click on `OK` then click `Next`.
+![Screenshot 2024-03-02 174040](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/664846bf-415f-4947-8eec-1167a757830e)
+![Screenshot 2024-03-02 174253](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e7ec4bd2-4cd3-4795-acb1-05338fac41bf)
 
-- Input the incorrect port if you have changed the WebsocketPort in the voicecraft settings.
-- Are trying to connect an external minecraft game to the VoiceCraft application.
-- Have not enabled UWP loopback(Windows Only). To enable it, You must open powershell in administrator mode and put in the following command `CheckNetIsolation LoopbackExempt -a -n="Microsoft.MinecraftUWP_8wekyb3d8bbwe"`
+Click on `Finish`.
 
-NOTE: IT IS NOT RECOMMENDED TO USE CLIENT SIDED POSITIONING AS CROSS WORLD TALKING IS AN ISSUE THAT CANNOT BE PREVENTED DUE TO MCWSS LIMITATIONS. ONLY USE THIS FEATURE IF THE SERVER ENFORCES IT OR YOU ARE ABLE TO HOST A PRIVATE VOICECRAFT SERVER. THIS METHOD CAN ALSO BE EXPLOITED SO BE AWARE THAT PEOPLE COULD LISTEN TO YOUR CONVERSATIONS ON HYBRID OR CLIENT SIDED MODE SERVERS!
+![Screenshot 2024-03-02 174633](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e197dd50-84e0-4953-ad40-13c54e956ac0)
+
+Once done, Open the installer `.msix` file and click on `Install`
