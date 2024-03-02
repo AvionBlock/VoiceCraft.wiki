@@ -25,6 +25,7 @@ Select `Local Machine` and click `Next`.
 ![Screenshot 2024-03-02 173503](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/02d86f75-e384-46c7-8976-527a703d8676)
 
 Select `Place all certificates in the following store` then click on `Browse`, Select `Trusted People` then click on `OK` then click `Next`.
+
 ![Screenshot 2024-03-02 174040](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/664846bf-415f-4947-8eec-1167a757830e)
 ![Screenshot 2024-03-02 174253](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e7ec4bd2-4cd3-4795-acb1-05338fac41bf)
 
