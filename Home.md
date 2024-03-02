@@ -1,6 +1,6 @@
 Welcome to the VoiceCraft Proximity Chat wiki!
 
-### Warning! Some things are outdated and some information is missing, The wiki will be updated when v1.0.1 version of VoiceCraft is released!
+### Warning! The Wiki is being rewritten for the v1.0.2 update! Information here will not work for v1.0.1 and before!
 
 ## Getting Started
 - [Installing the Client](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/wiki/Installing-the-Client)
