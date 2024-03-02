@@ -33,4 +33,9 @@ Click on `Finish`.
 
 ![Screenshot 2024-03-02 174633](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/e197dd50-84e0-4953-ad40-13c54e956ac0)
 
-Once done, Open the installer `.msix` file and click on `Install`
+### Installing
+Open the installer `.msix` file and click on `Install`
+
+![Screenshot 2024-03-02 180219](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/24916f96-4d7b-4dc2-9854-35986647882f)
+
+![Screenshot 2024-03-02 180236](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/ecf03a14-b86e-4a48-af48-c8fccec31d73)
