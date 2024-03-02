@@ -39,3 +39,7 @@ Open the installer `.msix` file and click on `Install`
 ![Screenshot 2024-03-02 180219](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/24916f96-4d7b-4dc2-9854-35986647882f)
 
 ![Screenshot 2024-03-02 180236](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/ecf03a14-b86e-4a48-af48-c8fccec31d73)
+
+Once installed, The application should start by itself after the installation however, to start the application again, You can just go to the windows start menu and click on the application.
+
+![Screenshot 2024-03-02 181210](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/178e4fa3-396a-4aac-8d66-2a8cc8a17efc)
