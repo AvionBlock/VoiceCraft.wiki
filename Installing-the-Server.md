@@ -4,7 +4,7 @@
 ### Downloading the server
 First navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download both files below.
 
-- VoiceCraft.Server.zip - Non packaged Windows, MACOS and Linux compatible server. [**REQUIRES YOU TO INSTALL .NET 7.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
+- VoiceCraft.Server.zip - Non packaged Windows, MACOS and Linux compatible server. [**REQUIRES YOU TO INSTALL .NET 8.0 DRIVERS.**](https://dotnet.microsoft.com/en-us/download)
 - VoiceCraft.Addon.BP.zip - Behaviour pack addon for BDS.
 - VoiceCraft.Addon.RP.zip - Resource pack addon for BDS.
 
@@ -22,7 +22,7 @@ If you are doing it manually. Here are the steps below:
 ```json
 {
   "pack_id" : "87b49038-e613-4216-b265-6101b83376e2",
-  "version" : [ 1, 4, 0 ]
+  "version" : [ 1, 0, 4 ]
  }
 ```
 
@@ -31,7 +31,7 @@ your file should look like this in case you have just created the file for the f
 [
  {
   "pack_id" : "87b49038-e613-4216-b265-6101b83376e2",
-  "version" : [ 1, 4, 0 ]
+  "version" : [ 1, 0, 4 ]
  }
 ]
 ```
@@ -55,13 +55,13 @@ To enable the `@minecraft/server-net` module. Navigate to `YourServer/config/def
 ```
 
 ### Starting the server
-Navigate inside your extracted `VoiceCraft.Server` folder and double click on `VoiceCraft.Server.exe`. This will start the server however, if for some reason a console window pops up and disappears instantly. This means you have not installed the .NET 7.0 Drivers. Please navigate to the top of this page to find the link to install the .NET 7.0 drivers. The server will also give you the link, but to see it. You will need to start the server via terminal.
+Navigate inside your extracted `VoiceCraft.Server` folder and double click on `VoiceCraft.Server.exe`. This will start the server however, if for some reason a console window pops up and disappears instantly. This means you have not installed the .NET 8.0 Drivers. Please navigate to the top of this page to find the link to install the .NET 8.0 drivers. The server will also give you the link, but to see it. You will need to start the server via terminal.
 
-If the server does not start, this means one of the `ServerProperties.json` is invalid or the MCComm failed to start due to not being able to bind to its port. If this happens the server will give you instructions on how to fix it.
+If the server does not start, this means one of the `ServerProperties.json` is invalid or the MCComm failed to start due to not being able to bind to its port. If this happens either run the server as administrator or allow the MCComm port connection through the netsh CLI (Applies to windows only).
 
 Once started. You will also need to port forward the appropriate ports listed in ServerProperties.json. You do not need to port forward MCComm port unless you explicitly need to connect an external minecraft server to the VoiceCraft server. Instructions Below...
 
 ### Linking the servers
 Once both servers are up and running. Join the minecraft server through minecraft and type the following command in chat. `!connect <yourserverIP> <MCCommPort> <ServerKey>` (Your server key is given to you in the VoiceCraft console when you start it). 
 
-If you are trying to link the minecraft server to a VoiceCraft server that is hosted on an external machine. You must input the IP address to that machine that can be found by typing `ipconfig` in terminal. If both the VoiceCraft server and the minecraft server are hosted on the same machine. You can type in the following address `127.0.0.1` or `localhost`.
+If you are trying to link the minecraft server to a VoiceCraft server that is hosted on an external machine. You must input the IP address to that machine that can be found by going to https://www.whatismyip.com/ and copying your public IPV4 address. If both the VoiceCraft server and the minecraft server are hosted on the same machine. You can type in the following address `127.0.0.1` or `localhost`.
