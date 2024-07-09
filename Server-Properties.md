@@ -19,11 +19,7 @@ Your ServerProperties.json file will get generated in the same directory as the 
       "Password": "",
       "Locked": true,
       "Hidden": true,
-      "OverrideSettings": {
-        "ProximityDistance": 30,
-        "ProximityToggle": true,
-        "VoiceEffects": true
-      }
+      "OverrideSettings": null
     }
   ],
   "ServerMOTD": "VoiceCraft Proximity Chat!",
