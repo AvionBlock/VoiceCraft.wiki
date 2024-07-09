@@ -2,35 +2,46 @@
 Your ServerProperties.json file will get generated in the same directory as the VoiceCraft.Server.exe file when you start the VoiceCraft server for the first time. Once generated, it will look like this.
 ```json
 {
-  "VoicePortUDP": 9050,
-  "SignallingPortTCP": 9050,
-  "MCCommPortTCP": 9051,
+  "VoiceCraftPortUDP": 9050,
+  "MCCommPortTCP": 9050,
   "PermanentServerKey": "",
   "ConnectionType": 0,
-  "ExternalServerTimeoutMS": 5000,
+  "ExternalServerTimeoutMS": 8000,
   "ClientTimeoutMS": 8000,
-  "Channels": [],
-  "ProximityDistance": 30,
-  "ProximityToggle": true,
-  "VoiceEffects": true,
+  "DefaultSettings": {
+    "ProximityDistance": 30,
+    "ProximityToggle": true,
+    "VoiceEffects": true
+  },
+  "Channels": [
+    {
+      "Name": "Main",
+      "Password": "",
+      "Locked": true,
+      "Hidden": true,
+      "OverrideSettings": {
+        "ProximityDistance": 30,
+        "ProximityToggle": true,
+        "VoiceEffects": true
+      }
+    }
+  ],
   "ServerMOTD": "VoiceCraft Proximity Chat!",
   "Debugger": {
     "LogExceptions": false,
-    "LogInboundVoicePackets": false,
-    "LogOutboundVoicePackets": false,
-    "LogInboundSignallingPackets": false,
-    "LogOutboundSignallingPackets": false,
+    "LogInboundPackets": false,
+    "LogOutboundPackets": false,
     "LogInboundMCCommPackets": false,
     "LogOutboundMCCommPackets": false,
-    "InboundVoiceFilter": [],
-    "OutboundVoiceFilter": [],
-    "InboundSignallingFilter": [],
-    "OutboundSignallingFilter": [],
+    "InboundPacketFilter": [],
+    "OutboundPacketFilter": [],
     "InboundMCCommFilter": [],
     "OutboundMCCommFilter": []
   }
 }
 ```
+
+## TO BE UPDATED!
 
 <br></br>
 
