@@ -1,27 +1,27 @@
 # Index
-- [Login](#Login)
-- [Accept](#Accept)
-- [Deny](#Deny)
-- [Bind](#Bind)
-- [Update](#Update)
-- [AckUpdate](#AckUpdate)
-- [GetChannels](#GetChannels)
-- [GetChannelSettings](#GetChannelSettings)
-- [SetChannelSettings](#SetChannelSettings)
-- [GetDefaultSettings](#GetDefaultSettings)
-- [SetDefaultSettings](#SetDefaultSettings)
-- [GetParticipants](#GetParticipants)
-- [DisconnectParticipant](#DisconnectParticipants)
-- [GetParticipantBitmask](#GetParticipantBitmask)
-- [SetParticipantBitmask](#SetParticipantBitmask)
-- [MuteParticipant](#MuteParticipant)
-- [UnmuteParticipant](#UnmuteParticipant)
-- [DeafenParticipant](#DeafenParticipant)
-- [UndeafenParticipant](#UndeafenParticipant)
-- [ANDModParticipantBitmask](#ANDModParticipantBitmask)
-- [ORModParticipantBitmask](#ORModParticipantBitmask)
-- [XORModParticipantBitmask](#XORModParticipantBitmask)
-- [ChannelMove](#ChannelMove)
+- [Login](#Login--mccompacket)
+- [Accept](#Accept--mccompacket)
+- [Deny](#Deny--mccompacket)
+- [Bind](#Bind--mccompacket)
+- [Update](#Update--mccompacket)
+- [AckUpdate](#AckUpdate--mccompacket)
+- [GetChannels](#GetChannels--mccompacket)
+- [GetChannelSettings](#GetChannelSettings--mccompacket)
+- [SetChannelSettings](#SetChannelSettings--mccompacket)
+- [GetDefaultSettings](#GetDefaultSettings--mccompacket)
+- [SetDefaultSettings](#SetDefaultSettings--mccompacket)
+- [GetParticipants](#GetParticipants--mccompacket)
+- [DisconnectParticipant](#DisconnectParticipants--mccompacket)
+- [GetParticipantBitmask](#GetParticipantBitmask--mccompacket)
+- [SetParticipantBitmask](#SetParticipantBitmask--mccompacket)
+- [MuteParticipant](#MuteParticipant--mccompacket)
+- [UnmuteParticipant](#UnmuteParticipant--mccompacket)
+- [DeafenParticipant](#DeafenParticipant--mccompacket)
+- [UndeafenParticipant](#UndeafenParticipant--mccompacket)
+- [ANDModParticipantBitmask](#ANDModParticipantBitmask--mccompacket)
+- [ORModParticipantBitmask](#ORModParticipantBitmask--mccompacket)
+- [XORModParticipantBitmask](#XORModParticipantBitmask--mccompacket)
+- [ChannelMove](#ChannelMove--mccompacket)
 
 ## MCCommPacket
 |Name    |Type  |Description                                 |
@@ -83,12 +83,13 @@
 
 ## SetChannelSettings : [MCCommPacket](#MCCommPacket)
 
-|Name             |Type|Description                                        |
-|-----------------|----|---------------------------------------------------|
-|ChannelId        |byte|The channel id to get the settings from.           |
-|ProximityDistance|int |The proximity distance that players can hear other.|
-|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
-|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
+|Name             |Type|Description                                            |
+|-----------------|----|-------------------------------------------------------|
+|ChannelId        |byte|The channel id to get the settings from.               |
+|ProximityDistance|int |The proximity distance that players can hear other.    |
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.           |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.       |
+|ClearSettings    |bool|Defines whether the channel settings should be cleared.|
 
 ## GetDefaultSettings : [MCCommPacket](#MCCommPacket)
 
