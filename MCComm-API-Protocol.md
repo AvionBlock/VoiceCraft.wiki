@@ -1,4 +1,6 @@
-#Index
+THIS PAGE IS STILL IN PROGRESS!
+
+# Index
 PACKETS TODO!
 
 ## MCCommPacket
@@ -37,7 +39,7 @@ PACKETS TODO!
 
 |Name   |Type    |Description                                            |
 |-------|--------|-------------------------------------------------------|
-|Players|[Player]("./#player")[]|An array of players to update in the VoiceCraft server.|
+|Players|[Player]("#player")[]|An array of players to update in the VoiceCraft server.|
 
 ## AckUpdate
 
