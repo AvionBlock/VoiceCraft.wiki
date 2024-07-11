@@ -1,135 +1,188 @@
-THIS PAGE IS STILL IN PROGRESS!
-
 # Index
-PACKETS TODO!
+- [Login](#Login)
+- [Accept](#Accept)
+- [Deny](#Deny)
+- [Bind](#Bind)
+- [Update](#Update)
+- [AckUpdate](#AckUpdate)
+- [GetChannels](#GetChannels)
+- [GetChannelSettings](#GetChannelSettings)
+- [SetChannelSettings](#SetChannelSettings)
+- [GetDefaultSettings](#GetDefaultSettings)
+- [SetDefaultSettings](#SetDefaultSettings)
+- [GetParticipants](#GetParticipants)
+- [DisconnectParticipant](#DisconnectParticipants)
+- [GetParticipantBitmask](#GetParticipantBitmask)
+- [SetParticipantBitmask](#SetParticipantBitmask)
+- [MuteParticipant](#MuteParticipant)
+- [UnmuteParticipant](#UnmuteParticipant)
+- [DeafenParticipant](#DeafenParticipant)
+- [UndeafenParticipant](#UndeafenParticipant)
+- [ANDModParticipantBitmask](#ANDModParticipantBitmask)
+- [ORModParticipantBitmask](#ORModParticipantBitmask)
+- [XORModParticipantBitmask](#XORModParticipantBitmask)
+- [ChannelMove](#ChannelMove)
 
 ## MCCommPacket
-
 |Name    |Type  |Description                                 |
 |--------|------|--------------------------------------------|
-|PacketId|byte  |The ID that defines the packet.             |
+|PacketId|byte  |The id that defines the packet.             |
 |Token   |string|The session token used to verify the sender.|
 
-## Login
+## Login : [MCCommPacket](#MCCommPacket)
 
 |Name    |Type  |Description                                    |
 |--------|------|-----------------------------------------------|
 |LoginKey|string|The key from the server to get a session token.|
 
-## Accept
+## Accept : [MCCommPacket](#MCCommPacket)
 
 |Name|Type|Description|
 |----|----|-----------|
 
-## Deny
+## Deny : [MCCommPacket](#MCCommPacket)
 
 |Name  |Type  |Description               |
 |------|------|--------------------------|
 |Reason|string|The reason for the denial.|
 
-## Bind
+## Bind : [MCCommPacket](#MCCommPacket)
 
 |Name     |Type  |Description                                           |
 |---------|------|------------------------------------------------------|
-|PlayerId |string|The Id of the ingame player.                          |
+|PlayerId |string|The id of the ingame player.                          |
 |PlayerKey|short |The key to bind to displayed on the VoiceCraft client.|
 |Gamertag |string|The gamertag of the ingame player.                    |
 
-## Update
+## Update : [MCCommPacket](#MCCommPacket)
 
-|Name   |Type    |Description                                            |
-|-------|--------|-------------------------------------------------------|
+|Name   |Type               |Description                                            |
+|-------|-------------------|-------------------------------------------------------|
 |Players|[Player](#player)[]|An array of players to update in the VoiceCraft server.|
 
-## AckUpdate
+## AckUpdate : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name           |Type    |Description                                    |
+|---------------|--------|-----------------------------------------------|
+|SpeakingPlayers|string[]|Contains a list of speaking ingame player id's.|
 
-## GetChannels
+## GetChannels : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type                                |Description                                                           |
+|--------|------------------------------------|----------------------------------------------------------------------|
+|Channels|Dicionary<byte, [Channel](#Channel)>|Contains a dictionary of channels registered in the VoiceCraft server.|
 
-## GetChannelSettings
+## GetChannelSettings : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name             |Type|Description                                        |
+|-----------------|----|---------------------------------------------------|
+|ChannelId        |byte|The channel id to get the settings from.           |
+|ProximityDistance|int |The proximity distance that players can hear other.|
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
 
-## SetChannelSettings
+## SetChannelSettings : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name             |Type|Description                                        |
+|-----------------|----|---------------------------------------------------|
+|ChannelId        |byte|The channel id to get the settings from.           |
+|ProximityDistance|int |The proximity distance that players can hear other.|
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
 
-## GetDefaultSettings
+## GetDefaultSettings : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name             |Type|Description                                        |
+|-----------------|----|---------------------------------------------------|
+|ProximityDistance|int |The proximity distance that players can hear other.|
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
 
-## SetDefaultSettings
+## SetDefaultSettings : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name             |Type|Description                                        |
+|-----------------|----|---------------------------------------------------|
+|ProximityDistance|int |The proximity distance that players can hear other.|
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
 
-## GetParticipants
+## GetParticipants : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name   |Type    |Description                                                |
+|-------|--------|-----------------------------------------------------------|
+|Players|string[]|Contains a list of connected and binded ingame player id's.|
 
-## DisconnectParticipant
+## DisconnectParticipant : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                               |
+|--------|------|------------------------------------------|
+|PlayerId|string|The player id that you want to disconnect.|
 
-## GetParticipantBitmask
+## GetParticipantBitmask : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                                        |
+|--------|------|---------------------------------------------------|
+|PlayerId|string|The player id that you want to get the bitmask for.|
+|Bitmask |uint  |The player's bitmask.                              |
 
-## SetParticipantBitmask
+## SetParticipantBitmask : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                                        |
+|--------|------|---------------------------------------------------|
+|PlayerId|string|The player id that you want to set the bitmask for.|
+|Bitmask |uint  |The bitmask to set.                                |
 
-## MuteParticipant
+## MuteParticipant : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                           |
+|--------|------|--------------------------------------|
+|PlayerId|string|The player id you want to server mute.|
 
-## UnmuteParticipant
+## UnmuteParticipant : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                             |
+|--------|------|----------------------------------------|
+|PlayerId|string|The player id you want to server unmute.|
 
-## DeafenParticipant
+## DeafenParticipant : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                             |
+|--------|------|----------------------------------------|
+|PlayerId|string|The player id you want to server deafen.|
 
-## UndeafenParticipant
+## UndeafenParticipant : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                               |
+|--------|------|------------------------------------------|
+|PlayerId|string|The player id you want to server undeafen.|
 
-## ANDModParticipantBitmask
+## ANDModParticipantBitmask : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                                               |
+|--------|------|----------------------------------------------------------|
+|PlayerId|string|The player id that you want to AND modify the bitmask for.|
+|Bitmask |uint  |The bitmask to apply.                                     |
 
-## ORModParticipantBitmask
+## ORModParticipantBitmask : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                                              |
+|--------|------|---------------------------------------------------------|
+|PlayerId|string|The player id that you want to OR modify the bitmask for.|
+|Bitmask |uint  |The bitmask to apply.                                    |
 
-## XORModParticipantBitmask
+## XORModParticipantBitmask : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name    |Type  |Description                                               |
+|--------|------|----------------------------------------------------------|
+|PlayerId|string|The player id that you want to XOR modify the bitmask for.|
+|Bitmask |uint  |The bitmask to apply.                                     |
 
-## ChannelMove
+## ChannelMove : [MCCommPacket](#MCCommPacket)
 
-|Name|Type|Description|
-|----|----|-----------|
+|Name     |Type  |Description                          |
+|---------|------|-------------------------------------|
+|PlayerId |string|The player id that you want to move. |
+|ChannelId|byte  |The channel id to move the player to.|
 
 # Classes
 
@@ -143,3 +196,21 @@ PACKETS TODO!
 |CaveDensity|float  |Used as a factor for calculating how much echo minus by per player distance.|
 |IsDead     |bool   |If the player is dead.                                                      |
 |InWater    |bool   |If the player is in water, used to produce muffle sounds.                   |
+
+
+## Channel
+
+|Name            |Type                                |Description                                                       |
+|----------------|------------------------------------|------------------------------------------------------------------|
+|Name            |string                              |The name of the channel.                                          |
+|Password        |string                              |The password to join the channel.                                 |
+|Locked          |bool                                |If the channel is locked and cannot be joined by a client request.|
+|Hidden          |bool                                |If the channel is hidden from clients (also locks the channel).   |
+|OverrideSettings|[ChannelOverride](#ChannelOverride)?|The settings on the channel that override the default settings    |
+
+## ChannelOverride
+|Name             |Type|Description                                        |
+|-----------------|----|---------------------------------------------------|
+|ProximityDistance|int |The proximity distance that players can hear other.|
+|ProximityToggle  |bool|Defines whether proximity is enabled or not.       |
+|VoiceEffects     |bool|Defines whether voice effects is enabled or not.   |
