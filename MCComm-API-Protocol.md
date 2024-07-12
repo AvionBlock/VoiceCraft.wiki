@@ -1,5 +1,6 @@
 # Index
 - [Login](#login--mccommpacket)
+- [Logout](#logout--mccommpacket)
 - [Accept](#accept--mccommpacket)
 - [Deny](#deny--mccommpacket)
 - [Bind](#bind--mccommpacket)
@@ -34,6 +35,11 @@
 |Name    |Type  |Description                                    |
 |--------|------|-----------------------------------------------|
 |LoginKey|string|The key from the server to get a session token.|
+
+## Logout : [MCCommPacket](#MCCommPacket)
+
+|Name    |Type  |Description                                    |
+|--------|------|-----------------------------------------------|
 
 ## Accept : [MCCommPacket](#MCCommPacket)
 
