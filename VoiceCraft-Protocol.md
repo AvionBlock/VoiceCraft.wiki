@@ -1,5 +1,30 @@
 # Index
 
+- [Login](#login--voicecraftpacket)
+- [Logout](#logout--voicecraftpacket)
+- [Accept](#accept--voicecraftpacket)
+- [Deny](#deny--voicecraftpacket)
+- [Ack](#ack--voicecraftpacket)
+- [Ping](#ping--voicecraftpacket)
+- [PingInfo](#pinginfo--voicecraftpacket)
+- [Binded](#binded--voicecraftpacket)
+- [Unbinded](#unbinded--voicecraftpacket)
+- [ParticipantJoined](#participantjoined--voicecraftpacket)
+- [ParticipantLeft](#participantleft--voicecraftpacket)
+- [Mute](#mute--voicecraftpacket)
+- [Unmute](#unmute--voicecraftpacket)
+- [Deafen](#deafen--voicecraftpacket)
+- [Undeafen](#undeafen--voicecraftpacket)
+- [JoinChannel](#joinchannel--voicecraftpacket)
+- [LeaveChannel](#leavechannel--voicecraftpacket)
+- [AddChannel](#addchannel--voicecraftpacket)
+- [RemoveChannel](#removechannel--voicecraftpacket)
+- [UpdatePosition](#updateposition--voicecraftpacket)
+- [FullUpdatePosition](#fullupdateposition--voicecraftpacket)
+- [UpdateEnvironmentId](#updateenvironmentid--voicecraftpacket)
+- [ClientAudio](#clientaudio--voicecraftpacket)
+- [ServerAudio](#serveraudio--voicecraftpacket)
+
 ## VoiceCraftPacket
 
 |Name    |Type  |Description                                                    |
