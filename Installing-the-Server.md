@@ -62,6 +62,6 @@ If the server does not start, this means one of the `ServerProperties.json` is i
 Once started. You will also need to port forward the appropriate ports listed in ServerProperties.json. You do not need to port forward MCComm port unless you explicitly need to connect an external minecraft server to the VoiceCraft server. Instructions Below...
 
 ### Linking the servers
-Once both servers are up and running. Join the minecraft server through minecraft and type the following command in chat. `!connect <yourserverIP> <MCCommPort> <ServerKey>` (Your server key is given to you in the VoiceCraft console when you start it). 
+Once both servers are up and running. Join the minecraft server through minecraft and type the following command in chat. `/voicecraft:connect <yourserverIP> <MCCommPort> <ServerKey>` (Your server key is given to you in the VoiceCraft console when you start it). 
 
 If you are trying to link the minecraft server to a VoiceCraft server that is hosted on an external machine. You must input the IP address to that machine that can be found by going to https://www.whatismyip.com/ and copying your public IPV4 address. If both the VoiceCraft server and the minecraft server are hosted on the same machine. You can type in the following address `127.0.0.1` or `localhost`.
