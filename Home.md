@@ -1,1 +1,1 @@
-THE WIKI HAS BEEN MOVED TO https://avionblock.github.io/VoiceCraft/v1.0.7/introduction.html
+THE WIKI HAS BEEN MOVED TO https://voicecraft.avion.team/en
